@@ -3,9 +3,3 @@
 </p>
 
 ## Why Photon
-
-<p align="center">
-  <strong>Why Photon</strong>
-</p>
-
-
