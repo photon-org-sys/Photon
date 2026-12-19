@@ -1,2 +1,6 @@
 target/
 *.zip
+
+target/
+*.swp
+*.zip
